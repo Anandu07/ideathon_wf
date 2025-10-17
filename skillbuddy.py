@@ -267,7 +267,7 @@ if page == "Dashboard":
     st.subheader("Recent Activity")
     activity_data = pd.DataFrame({
         "Activity": ["Completed Mission", "Joined Squad", "Booked Lab", "Submitted Review"],
-        "Date": ["2023-11-05", "2023-11-04", "2023-11-03", "2023-11-02"],
+        "Date": ["2025-11-05", "2025-11-04", "2025-11-03", "2025-11-02"],
         "Points": [150, 50, 25, 75]
     })
     st.dataframe(activity_data, use_container_width=True)
@@ -278,7 +278,7 @@ if page == "Dashboard":
     st.subheader("Upcoming Events")
     events_data = pd.DataFrame({
         "Event": ["Squad Meetup", "Lab Session", "Mission Deadline", "Peer Review"],
-        "Date": ["2023-11-10", "2023-11-12", "2023-11-15", "2023-11-18"],
+        "Date": ["2025-11-10", "2025-11-12", "2025-11-15", "2025-11-18"],
         "Time": ["14:00", "10:00", "23:59", "16:00"]
     })
     st.dataframe(events_data, use_container_width=True)
@@ -505,13 +505,13 @@ elif page == "Collaborative Missions":
     completed_missions = [
         {
             "title": "Basic Circuit Analysis",
-            "completion_date": "2023-10-28",
+            "completion_date": "2025-10-28",
             "points_earned": 100,
             "rating": 4.5
         },
         {
             "title": "Component Identification Challenge",
-            "completion_date": "2023-10-15",
+            "completion_date": "2025-10-15",
             "points_earned": 75,
             "rating": 4.0
         }
@@ -694,6 +694,7 @@ st.markdown("""
 ---
 <div style="text-align: center; color: #666;">
     <p>SkillSquad - AI-Powered Peer Learning Ecosystem</p>
-    <p>© 2023 SkillSquad. All rights reserved.</p>
+    <p>© 2025 SkillSquad. All rights reserved.</p>
 </div>
+
 """, unsafe_allow_html=True)
